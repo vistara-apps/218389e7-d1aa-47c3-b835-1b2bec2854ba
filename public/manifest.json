@@ -1,0 +1,14 @@
+{
+  "name": "$BLU Meme Spreader",
+  "description": "$BLU Meme Spreader is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://218389e7-d1aa-47c3-b835-1b2bec2854ba.vercel.app",
+  "properties": {
+    "app": {
+      "name": "$BLU Meme Spreader",
+      "description": "$BLU Meme Spreader is a Base Mini App built with Zara.",
+      "url": "https://218389e7-d1aa-47c3-b835-1b2bec2854ba.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

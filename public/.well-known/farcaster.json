@@ -10,7 +10,7 @@
     "iconUrl": "https://blu-meme-app.xyz/icon-256x256.png",
     "splashImageUrl": "https://blu-meme-app.xyz/splash-200x200.png",
     "splashBackgroundColor": "#0052ff",
-    "homeUrl": "https://blu-meme-app.xyz",
-    "webhookUrl": "https://blu-meme-app.xyz/api/farcaster/webhook"
+    "homeUrl": "https://app-ec2854ba-fcj8.vercel.app",
+    "webhookUrl": "https://app-ec2854ba-fcj8.vercel.app/api/webhook"
   }
 }
